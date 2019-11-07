@@ -7,6 +7,3 @@
 ### 2. 규칙 
 [구글 도큐먼트 링크 (클릭)](https://drive.google.com/open?id=1LOPrmNN7FzJOKXnen9C94mJ-KDO6B7QMsyTKERIwWck)
 - 깃 플로우 및 그라운드 룰
-
-######  주의사항
-- 제목 변경 금지
