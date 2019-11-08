@@ -2,7 +2,7 @@
 - [지각 기록](https://github.com/connect-foundation/2019-18/wiki/%EC%A7%80%EA%B0%81-%EA%B8%B0%EB%A1%9D)  
 
 ## 2. 스크럼 
-- 스크럼 문서
+- [스크럼 문서](https://github.com/connect-foundation/2019-18/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 3. 변경 내역
 - [1. 기능 목록 변경 내역](https://github.com/connect-foundation/2019-18/wiki/1.-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-%EB%B3%80%EA%B2%BD-%EB%82%B4%EC%97%AD)
