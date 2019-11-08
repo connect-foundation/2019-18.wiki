@@ -1,5 +1,5 @@
 ## 1. 그라운드 룰
-- 지각 기록  
+- [지각 기록](https://github.com/connect-foundation/2019-18/wiki/%EC%A7%80%EA%B0%81-%EA%B8%B0%EB%A1%9D)  
 
 ## 2. 스크럼 
 - 스크럼 문서
