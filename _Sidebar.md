@@ -10,4 +10,4 @@
 - [2. 규칙 변경 내역](https://github.com/connect-foundation/2019-18/wiki/2.-%EA%B7%9C%EC%B9%99-%EB%B3%80%EA%B2%BD-%EB%82%B4%EC%97%AD)
 
 ## 4. 스프린트
-- [week1]()
+- [week1](https://github.com/connect-foundation/2019-18/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-week1)
