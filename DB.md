@@ -7,6 +7,14 @@
     mongo -u root —host 106.10.58.138:2020 -p
 ```    
 
+  - 데이터 베이스 목록 
+    - 개발용
+      - LJH_dev, LJH_test   
+      - MJM_dev, MJM_test
+      - SCHH_dev, SCHH_test 
+    - 배포용
+      - CRAFOLIO
+
 ### 2. 도커를 활용한 설치 과정 
 #### 2.1 도커 설치 
   - 도커 설치 
