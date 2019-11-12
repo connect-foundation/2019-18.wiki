@@ -53,6 +53,7 @@ services:
     volumes:
         - ./init-mongo.js:/docker-entry-initdb.d/init-mongo.js:ro  ##  (밖)->(컨테이너 안) ./init.js -> /docker .... :ro 읽기 전용으로 복사
         - ./mongo-volume:/data/db  ##  컨테이너 외부의 디렉터리(./mongo-volume) mongodb와 연동
+    ports:
         - '2020-2022:27017-27019'  ##  외부 포트를 컨테이너 내부 포트(27017-27019)와 연결 
     command:
         - --auth  ##  !!!! 중요 옵션, 몽고 디비는 기본 옵션이 사용자 검증 없이 접속이 되므로 이 옵션을 꼭 할 것 
