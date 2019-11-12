@@ -4,11 +4,10 @@
   ### 1. 접속 방법 
 ```shell
     mongo -u root —host 106.10.58.138:2020 -p
-    //(root - > 각자 계정으로 바꿔서 사용)
+    %root - > 각자 계정으로 바꿔서 사용
 ```
   ### 2. 도커를 활용한 설치 과정 
-
-    #### 2.1 도커 설치 
+  #### 2.1 도커 설치 
         - 도커 설치 
 ```shell
 curl -fsSL https://get.docker.com/ | sudo sh
