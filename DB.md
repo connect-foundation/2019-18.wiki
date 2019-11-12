@@ -2,9 +2,10 @@
    [참고한 (거의 복붙) 블로그](https://medium.com/faun/managing-mongodb-on-docker-with-docker-compose-26bf8a0bbae3)
 
   - 1. 접속 방법 
+```shell
     - mongo -u root —host 106.10.58.138:2020 -p
       (root - > 각자 계정으로 바꿔서 사용)
-
+```
   - 2. 도커를 활용한 설치 과정 
 
     - 2.1 도커 설치 
