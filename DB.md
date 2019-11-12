@@ -1,14 +1,14 @@
 ## mongo db 접속 방법 및 도커를 활용한 설치 과정
    [참고한 (거의 복붙) 블로그](https://medium.com/faun/managing-mongodb-on-docker-with-docker-compose-26bf8a0bbae3)
 
-  - 1. 접속 방법 
+  ### 1. 접속 방법 
 ```shell
     mongo -u root —host 106.10.58.138:2020 -p
     //(root - > 각자 계정으로 바꿔서 사용)
 ```
-  - 2. 도커를 활용한 설치 과정 
+  ### 2. 도커를 활용한 설치 과정 
 
-    - 2.1 도커 설치 
+    #### 2.1 도커 설치 
         - 도커 설치 
 ```shell
 curl -fsSL https://get.docker.com/ | sudo sh
@@ -19,12 +19,12 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-
 # 실행 권한 부여
 sudo chmod +x /usr/local/bin/docker-compose
 ```
-    - 2.2 몽고디비 이미지 설치 
+    #### 2.2 몽고디비 이미지 설치 
 ```shell
 docker pull mongo:latest
 ```
     
-    - 2.3 init용 js 및 yml파일 작성 
+    #### 2.3 init용 js 및 yml파일 작성 
 - docker-compose.yml
 ```shell
 version: '3'
@@ -53,7 +53,7 @@ db.createUser([{
    roles: ["root"]
 }])
 ```
-    - 2.3. 실행 
+    #### 2.3 실행 
 - 실행 
 ```shell
 docker-compose up -d
