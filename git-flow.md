@@ -1,16 +1,9 @@
-# git flow
-
-
-
-
 
 Main repo: [connect-foundation](https://github.com/connect-foundation?type=source)
 
 Origin repo: Main repo를 자기 계정으로 fork한 repo
 
 ------
-
-
 
 Main repo를 Origin repo로 fork 
 
@@ -36,7 +29,9 @@ upstream add 된거 확인하기
 git remote -v
 ```
 
-`로컬에서 `feature/login` 브랜치 생성
+------
+
+로컬에서 `feature/login` 브랜치 생성
 
 ```shell
 # in develop branch
@@ -66,6 +61,8 @@ git merge feature/login
 
 Origin의 `develop`에서 Main의 `develop` 로  PR 날림
 
+------
+
 만약 내 PR이 `conflict` 났다면, Origin 의 `develop` 에서 Main repo 의 최신상태를 pull해야함
 
 ```shell
@@ -83,6 +80,8 @@ git commit
 # 자동으로 merge message 생성해줌
 git push origin develop
 ```
+
+------
 
 존재하는 모든  PR이 머지된 후 최신소스를 받고 개발을 시작하고 싶다면
 
