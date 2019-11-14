@@ -2,8 +2,10 @@
 Main repo: [connect-foundation](https://github.com/connect-foundation?type=source)
 
 Origin repo: Main repo를 자기 계정으로 fork한 repo
-<img width="764" alt="1" src="https://user-images.githubusercontent.com/31717060/68844340-fafb5a00-070c-11ea-953c-1935a218bfa8.png">
 
+
+<img width="764" alt="1" src="https://user-images.githubusercontent.com/31717060/68844340-fafb5a00-070c-11ea-953c-1935a218bfa8.png">
+https://meetup.toast.com/posts/116
 ------
 
 Main repo를 Origin repo로 fork 
