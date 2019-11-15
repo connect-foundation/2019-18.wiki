@@ -16,5 +16,5 @@
 ## 5. 기술공유
 - [week1](https://github.com/connect-foundation/2019-18/wiki/Week1_%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0_%EB%AA%BD%EA%B5%AC%EC%8A%A4&&TypeScript)
 
-## 6. 회고 
+## 6. 팀 회고록
 - [week1](https://github.com/connect-foundation/2019-18/wiki/week1-%ED%9A%8C%EA%B3%A0)
