@@ -3,8 +3,8 @@
 - [git-flow](https://github.com/connect-foundation/2019-18/wiki/git-flow)
 
 ## 2. 스크럼 [hackmd link](https://hackmd.io/Y1wo6qVNRmSLxXRCF99tBw?edit)
-- [week1](https://github.com/connect-foundation/2019-18/wiki/week1)
-- [week2](https://github.com/connect-foundation/2019-18/wiki/week2)
+- [week0](https://github.com/connect-foundation/2019-18/wiki/week1)
+- [week1](https://github.com/connect-foundation/2019-18/wiki/week2)
 ## 3. 변경 내역
 - [1. 기능 목록 변경 내역](https://github.com/connect-foundation/2019-18/wiki/1.-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-%EB%B3%80%EA%B2%BD-%EB%82%B4%EC%97%AD)
 
@@ -14,4 +14,4 @@
 - [week1](https://github.com/connect-foundation/2019-18/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-week1)
 
 ## 5. 기술공유
-- [week1](https://github.com/connect-foundation/2019-18/wiki/Week1_%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0_%EB%AA%BD%EA%B5%AC%EC%8A%A4&&TypeScript);
+- [week1](https://github.com/connect-foundation/2019-18/wiki/Week1_%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0_%EB%AA%BD%EA%B5%AC%EC%8A%A4&&TypeScript)
