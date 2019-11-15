@@ -3,7 +3,7 @@
 1. 신철헌 
  - 어제 한 일 : oauth 관련 코드 준비, 린트 관련 비쥬얼 코드 환경설정  
  - 오늘 할 일 : 배포, (주말) 리덕스, 포트 정리 
- - 이슈 :  리뷰 받을 코드가 없다니, [세미나 참석](https://innovationlab191115seminar.splashthat.com/?fbclid=IwAR1fPyzhQMC0Ajaemdb4jkVCM7nARccd_0NO_BMa_7rYovDZkFVZNsTkZDk)
+ - 이슈 :  리뷰 받을 코드가 없다니, [Seminar: 개발자 커리어 로드맵 참석](https://innovationlab191115seminar.splashthat.com/?fbclid=IwAR1fPyzhQMC0Ajaemdb4jkVCM7nARccd_0NO_BMa_7rYovDZkFVZNsTkZDk)
 
 2. 이준호
 - 어제 한 일 : 머지, 에러 수정, 
