@@ -14,4 +14,4 @@
 - [week1](https://github.com/connect-foundation/2019-18/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-week1)
 
 ## 5. 기술공유
-- [week1]();
+- [week1](https://github.com/connect-foundation/2019-18/wiki/Week1_%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0_%EB%AA%BD%EA%B5%AC%EC%8A%A4&&TypeScript);
