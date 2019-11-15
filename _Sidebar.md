@@ -2,7 +2,7 @@
 - [지각 기록](https://github.com/connect-foundation/2019-18/wiki/%EC%A7%80%EA%B0%81-%EA%B8%B0%EB%A1%9D)  
 - [git-flow](https://github.com/connect-foundation/2019-18/wiki/git-flow)
 
-## 2. 스크럼 
+## 2. 스크럼 [hackmd link](https://hackmd.io/Y1wo6qVNRmSLxXRCF99tBw?edit)
 - [week1](https://github.com/connect-foundation/2019-18/wiki/week1)
 - [week2](https://github.com/connect-foundation/2019-18/wiki/week2)
 ## 3. 변경 내역
