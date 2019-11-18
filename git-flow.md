@@ -1,14 +1,12 @@
+# git flow
+
+
+
+
 
 Main repo: [connect-foundation](https://github.com/connect-foundation?type=source)
 
 Origin repo: Main repo를 자기 계정으로 fork한 repo
-
-
-<img width="764" alt="1" src="https://user-images.githubusercontent.com/31717060/68844340-fafb5a00-070c-11ea-953c-1935a218bfa8.png">
-
-
-https://meetup.toast.com/posts/116
-
 
 ------
 
@@ -94,5 +92,14 @@ git push origin develop
 
 ```shell
 # in develop branch
+git checkout -b upstream-develop
+# in upstream-develop branch
 git pull --rebase upstream develop
+git checkout develop
+# in develop branch
+git reabse upstream-develop
+
+git checkout -b featrue/jmj/uploadimage
+# in feature/jmj/uploadimage
+개발 시작.
 ```
