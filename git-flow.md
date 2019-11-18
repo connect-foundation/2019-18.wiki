@@ -1,7 +1,3 @@
-# git flow
-
-
-
 
 
 Main repo: [connect-foundation](https://github.com/connect-foundation?type=source)
