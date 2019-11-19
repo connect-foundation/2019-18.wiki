@@ -4,7 +4,7 @@
 
 11.19 적용상황
 
-- [] package.json 정리 
+- [ ] package.json 정리 
 - [x] 코드 스타일
     - 린트 적용
 ---
