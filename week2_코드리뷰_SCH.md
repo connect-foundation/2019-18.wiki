@@ -1,11 +1,14 @@
-Week 2 코드리뷰 정리 
 
---- 11.19 적용상황
+
+--- 
+
+11.19 적용상황
 
 - [] package.json 정리 
 - [x] 코드 스타일
     - 린트 적용
 ---
+
 ## 1. package.json 정리 
 
 ### dependencies와 devDependencies의 차이를 공부해보시면 좋을 것 같습니다.
