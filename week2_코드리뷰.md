@@ -1,7 +1,7 @@
 Week 2 코드리뷰 정리 
 
 
-## 1. package.json 정리 
+# 1. package.json 정리 
 
 ## dependencies와 devDependencies의 차이를 공부해보시면 좋을 것 같습니다.
 
@@ -23,7 +23,7 @@ https://nodejs.org/docs/latest-v12.x/api/index.html
 
 https://docs.npmjs.com/files/package.json#engines
 
-2. 코드 스타일 
+# 2. 코드 스타일 
 
 - 린트 설정 체크
 
