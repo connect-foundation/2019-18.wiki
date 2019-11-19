@@ -1,3 +1,5 @@
+https://github.com/connect-foundation/2019-18/pull/50
+
 ### env 파일을 작성했습니다. 추가적으로 더 감춰야할 정보가 있는지 궁금합니다.
 
 아래 링크를 살펴보시면 좋을것 같습니다.
