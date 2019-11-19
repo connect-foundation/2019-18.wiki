@@ -1,9 +1,14 @@
 Week 2 코드리뷰 정리 
 
+--- 11.19 적용상황
 
-# 1. package.json 정리 
+- [] package.json 정리 
+- [x] 코드 스타일
+    - 린트 적용
+---
+## 1. package.json 정리 
 
-## dependencies와 devDependencies의 차이를 공부해보시면 좋을 것 같습니다.
+### dependencies와 devDependencies의 차이를 공부해보시면 좋을 것 같습니다.
 
 - npm install --save 
 -> dep...
@@ -15,15 +20,15 @@ Week 2 코드리뷰 정리
 런타임에도 계속 쓰이는 것이면 dependencies에 넣어야 합니다.
 
 
-## path모듈은 노드 기본 내장모듈
+### path모듈은 노드 기본 내장모듈
 
 https://nodejs.org/docs/latest-v12.x/api/index.html
 
-## 엔진 node버전을 명시, 하위 node 엔진 사용시 경고를 생성할 수 있을 것 같습니다.
+### 엔진 node버전을 명시, 하위 node 엔진 사용시 경고를 생성할 수 있을 것 같습니다.
 
 https://docs.npmjs.com/files/package.json#engines
 
-# 2. 코드 스타일 
+## 2. 코드 스타일 
 
 - 린트 설정 체크
 
