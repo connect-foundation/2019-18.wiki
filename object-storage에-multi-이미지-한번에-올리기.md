@@ -1,5 +1,5 @@
 
-# object storage의 업로드 다운로드는 기본적으로 stream을 사용한다.
+## object storage의 업로드 다운로드는 기본적으로 stream을 사용한다.
 
 ## stream이란?
 
@@ -7,7 +7,7 @@
 >
 > Streaming involves breaking a resource that you want to receive over a network down into small chunks, then processing it bit by bit. 
 
-스트림은 배열이나 문자열같은 데이터 컬력션이다. 엄청 큰 데이터를 다룰 때나, 외부 소스로부터 데이터를 한번에 한 청크(chunk)씩 가져올때 사용된다. 노드의 많은 내장 모듈은 스트림 인터페이스를 구현한 것이다.
+스트림은 배열이나 문자열같은 데이터 컬렉션이다. 엄청 큰 데이터를 다룰 때나, 외부 소스로부터 데이터를 한번에 한 청크(chunk)씩 가져올때 사용된다. 노드의 많은 내장 모듈은 스트림 인터페이스를 구현한 것이다.
 
 우리가 자주 사용하는 request to an HTTP server, response to an HTTP client 을 까보면 안에 stream 을 이용한걸 볼 수 있다.
 
@@ -17,7 +17,7 @@
 
 ## stream을 이용하는 이유는?
 
-만약 server가 용량이 엄청 큰 **big.file**을 client에게 reponse한다고 가정해봅시다. 
+만약 server가 용량이 엄청 큰 **big.file**을 client에게 response한다고 가정해봅시다. 
 
 ```javascript
 const fs = require('fs');
@@ -40,7 +40,7 @@ server 가 **big.file**을 자신의 **메모리**에 load를 하겠죠. **전�
 어떻게 해야할까요?
 
 - 파일을 **분할**해서 읽고 읽자마자 **바로** 보내버립시다.
-- HTTP응답 객체는 write stream 이 가능한 객체입니다. 그러므로 big.file 을 읽는 부분을 read stram으로 바꿔서 read stream 과 write stream을 파이프로 이어주면 위 와같은 문제를 해결할 수 있습니다.
+- HTTP응답 객체는 write stream 이 가능한 객체입니다. 그러므로 big.file 을 읽는 부분을 read stream으로 바꿔서 read stream 과 write stream을 파이프로 이어주면 위 와같은 문제를 해결할 수 있습니다.
 
 ```javascript
 const fs = require('fs');
