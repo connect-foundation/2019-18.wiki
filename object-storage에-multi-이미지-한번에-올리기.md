@@ -11,7 +11,7 @@
 
 우리가 자주 사용하는 request to an HTTP server, response to an HTTP client 을 까보면 안에 stream 을 이용한걸 볼 수 있다.
 
-이미지
+![strem](https://user-images.githubusercontent.com/31717060/69399367-3d3a2200-0d31-11ea-9b4c-31b344ec7379.png)
 
 [출처](https://github.com/FEDevelopers/tech.description/wiki/Node.js-Stream-당신이-알아야할-모든-것)
 
