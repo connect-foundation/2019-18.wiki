@@ -8,7 +8,6 @@ https://www.opentutorials.org/module/384/4511
 
 ## 설치를 위한 다운로드
 
-------
 
 ```shell
 mkdir practice
@@ -62,7 +61,6 @@ tar -xvf v0.61.tar.gz
 
 ## 설치
 
-------
 
 ```shell
 sudo apt-get update
@@ -88,7 +86,6 @@ sudo make install
 
 ## NGINX 실행
 
-------
 
 NGINX를 실행보자. 성공했다면 아무런 메시지도 출력되지 않을 것이다. 
 
@@ -98,7 +95,7 @@ sudo /usr/local/nginx/sbin/nginx
 
 NGINX가 설치된 머신의 호스트(IP)로 접근해보자. 
 
-이미지
+![image](https://user-images.githubusercontent.com/31717060/69427481-e2291f00-0d72-11ea-92cc-92f450dc9e2c.png)
 
 
 
