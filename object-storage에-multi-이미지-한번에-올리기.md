@@ -1,5 +1,5 @@
 
-* object storage의 업로드 다운로드는 기본적으로 stream을 사용한다.*
+*object storage의 업로드 다운로드는 기본적으로 stream을 사용한다.*
 
 ## stream이란?
 
