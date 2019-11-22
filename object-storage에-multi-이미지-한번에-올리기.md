@@ -13,7 +13,7 @@
 
 ![strem](https://user-images.githubusercontent.com/31717060/69399367-3d3a2200-0d31-11ea-9b4c-31b344ec7379.png)
 
-[출처](https://github.com/FEDevelopers/tech.description/wiki/Node.js-Stream-당신이-알아야할-모든-것)
+[이미지출처](https://github.com/FEDevelopers/tech.description/wiki/Node.js-Stream-당신이-알아야할-모든-것)
 
 ## stream을 이용하는 이유는?
 
@@ -156,6 +156,8 @@ DiskStorage.prototype._handleFile = function _handleFile (req, file, cb) {
 ### 결과 
 
 Ncloud object storage에 잘 올라간다.
+
+<img width="807" alt="스크린샷 2019-11-22 오후 2 03 12" src="https://user-images.githubusercontent.com/31717060/69399409-5f33a480-0d31-11ea-8a90-27530560ab29.png">
 
 
 
