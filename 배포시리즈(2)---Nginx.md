@@ -51,29 +51,29 @@ vim default.conf
 
 ```shell
 server {
-	# 80을 듣고 있다.
+  # 80을 듣고 있다.
   listen 80;
   # 해당 서버의 주소이다. (NCloud 공인IP 주소)
   server_name 101.101.163.55;
   # error 로그를 기록하라고 설정한다.
   error_log /var/log/101.101.163.55.error debug;
 
-	# 해당 서버의 location 단위이다. 즉, 101.101.163.55라는 서버 주소를 가지고 URL이 /로 시작하는 모든 요청은 아래 location 블록이 처리한다.
+  # 해당 서버의 location 단위이다. 즉, 101.101.163.55라는 서버 주소를 가지고 URL이 /로 시작하는 모든 요청은 아래 location 블록이 처리한다.
   location / {
-  		# react 를 build 하면 build 라는 폴더가 생긴다. 그 곳을 root로 매핑시켜준다.
-      root /root/project/2019-18/client/build;
-      # 시작점은 root 에 있는 index.html이다.
-      index index.html;
-      # ? 잘 모르겠다. 
-      try_files $uri $uri/ /index.html;
+    # react 를 build 하면 build 라는 폴더가 생긴다. 그 곳을 root로 매핑시켜준다.
+    root /root/project/2019-18/client/build;
+    # 시작점은 root 에 있는 index.html이다.
+    index index.html;
+    # ? 잘 모르겠다. 
+    try_files $uri $uri/ /index.html;
   }
-  
+
   # 해당 서버의 location 단위이다. 즉, 101.101.163.55라는 서버 주소를 가지고 URL 이 /api로 시작하는 모든 요청은 아래 location 블록이 처리한다. 순서를 유의할 필요가 없나 의문이든다. 
   location /api {
-  	# reverse proxy를 사용하기 위해 proxy_pass 를 사용했다. react 처리 중에 서버의 도움이 필요하다면 101.101.163.55/api/* 형태를 띄는 request를 날리면 된다. 
+    # reverse proxy를 사용하기 위해 proxy_pass 를 사용했다. react 처리 중에 서버의 도움이 필요하다면 101.101.163.55/api/* 형태를 띄는 request를 날리면 된다. 
     proxy_pass http://localhost:3050$request_uri;
   }
-  
+
 }
 ```
 
