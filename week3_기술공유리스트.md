@@ -4,3 +4,5 @@
 ### 2. [object storage 에 이미지 여러개 올리기](https://github.com/connect-foundation/2019-18/wiki/object-storage%EC%97%90-multi-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%95%9C%EB%B2%88%EC%97%90-%EC%98%AC%EB%A6%AC%EA%B8%B0)
 
 ### 3. [배포시리즈(2) - Nginx](https://github.com/connect-foundation/2019-18/wiki/%EB%B0%B0%ED%8F%AC%EC%8B%9C%EB%A6%AC%EC%A6%88(2)---Nginx)
+
+### 4. [week3](https://github.com/connect-foundation/2019-18/wiki/%5Bweek1%5Dreviewed-feedback-JOMINJI)
