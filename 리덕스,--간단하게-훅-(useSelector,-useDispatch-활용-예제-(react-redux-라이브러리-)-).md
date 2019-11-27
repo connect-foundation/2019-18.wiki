@@ -6,12 +6,15 @@
 - 간단한 방법은 훅을 쓰는 것 
 
 ### useSelector
+- 스토어의 상태를 가져온다. 
+- 매개변수로 전달한 함수를 통해 필요한 상태를 반환하도록 한다. 
 
 ```typescript
   const currentUserState = useSelector((state:RootState)=>state.login, []);
 ```
 
 ### useDispatch  
+- 디스패치 함수를 가져와서 사용할 수 있게 된다. 
 
 ```typescript
   const dispatch = useDispatch()
@@ -19,5 +22,12 @@
   /// setuser ( Action 생성자 함수 ) 
   ///
 ```
+
+### 언제 만들어진거고 성능문제는 없을까 ??
+- tbc  (to be continued ... ) 
+
+### 결론 
+- 깔끔하고 맘에 든다
+
 
 ##### 출처 : [react-redux 에서 Hooks 사용하기](https://velog.io/@velopert/react-redux-hooks)
