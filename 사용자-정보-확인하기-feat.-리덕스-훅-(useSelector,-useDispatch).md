@@ -7,7 +7,7 @@ const LoginUser = useSelector((state:RootState) => state.login);
 
 // currentUserState의 타입
 export type LoginUserState = {
-    isLogin: boolean;// 로그인 여부.. 로그인이 true면, 다른 값이 있을 것을 약속한다.
+    isLogin: boolean;// 로그인 여부.. 로그인이 true면, 다른 값이 있을 것 같습니다.(대체로)
     email: string;
     name: string;
     thumbnailUrl: string;
