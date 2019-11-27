@@ -5,9 +5,9 @@
 - 오늘 할 일 : 시간 그만쓰고 빨리 라이브러리 적용해서 디테일을 마무리함 ( 로그인, 회원가입 )
 - 이슈 :
 - 라이브러리
- 회원가입 input 검증 - 라이브러리 ?   
- 로그인 페이지 경고 모달 - 라이브러리 ?
- 라이브러리 적용 태그 - https://www.npmjs.com/package/react-tag-input
+  - 회원가입 input 검증 - 라이브러리 ?  
+  - 로그인 페이지 경고 모달 - 라이브러리 ?
+  - 태그 - https://www.npmjs.com/package/react-tag-input
          
 2. 이준호
 - 어제 한 일 : work-detail 페이지 디자인, 이미지 데이터 받아오는 api 작성
