@@ -1,5 +1,6 @@
-### 사용자 정보 확인하는 법
+#  1. 사용자 정보 확인하는 법
 ```typescript
+// import 해야될 것 
 import { useSelector } from 'react-redux';
 import { RootState } from '../modules'
 const LoginUser = useSelector((state:RootState) => state.login);
@@ -13,7 +14,7 @@ export type LoginUserState = {
     originUrl: string;
 }
 ```
-
+#  2. 리덕스 훅 
 ### 상황 
 - 리덕스에 로그인한 사용자 정보를 상태로 저장하고 있고, 필요한 컴포넌트에서 이를 꺼내서 쓰게 하고 싶다. 
 
