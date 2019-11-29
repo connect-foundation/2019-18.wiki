@@ -22,4 +22,4 @@
 - [week4](https://github.com/connect-foundation/2019-18/wiki/week4_%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 ## 6. 팀 회고록
 - [week1](https://github.com/connect-foundation/2019-18/wiki/week1-%ED%9A%8C%EA%B3%A0)
-- [week4](https://github.com/connect-foundation/2019-18/wiki/week1_%ED%9A%8C%EA%B3%A0)
+- [week4](https://github.com/connect-foundation/2019-18/wiki/week4_%ED%9A%8C%EA%B3%A0)
