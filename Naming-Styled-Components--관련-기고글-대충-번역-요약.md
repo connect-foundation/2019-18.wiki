@@ -25,7 +25,7 @@ const Navigation = () => (
    - tree shaking 이 실패한다 ( 사용되지 않는 코드를 삭제하는 기술) 
    - 매우 작은 스타일 컴포넌트를 파일내에 생성하고 싶으면 어떻게 할까.. 
 
-#### 매우 작은 컴포넌트를 추가하고 싶을 때 제안 (S를 생성) 
+#### 매우 작은 컴포넌트를 추가하고 싶을 때 제안 (S객체 를 생성) 
 
 ```javascript
 import Header from ‘Components/Header’;
