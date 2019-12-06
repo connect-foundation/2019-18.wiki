@@ -26,3 +26,4 @@
 ## 6. 팀 회고록
 - [week0](https://github.com/connect-foundation/2019-18/wiki/week0-%ED%9A%8C%EA%B3%A0)
 - [week3](https://github.com/connect-foundation/2019-18/wiki/week3_%ED%9A%8C%EA%B3%A0)
+- [week4](https://github.com/connect-foundation/2019-18/wiki/week4_review)
