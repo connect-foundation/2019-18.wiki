@@ -8,6 +8,8 @@
 - [week2](https://github.com/connect-foundation/2019-18/wiki/week2_scrum)
 - [week3](https://github.com/connect-foundation/2019-18/wiki/week3_scrum)
 - [week4](https://github.com/connect-foundation/2019-18/wiki/week4_scrum)
+- [week5](https://github.com/connect-foundation/2019-18/wiki/week5_scrum)
+
 
 ## 3. 변경 내역
 - [1. 기능 목록 변경 내역](https://github.com/connect-foundation/2019-18/wiki/1.-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-%EB%B3%80%EA%B2%BD-%EB%82%B4%EC%97%AD)
