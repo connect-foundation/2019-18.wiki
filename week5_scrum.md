@@ -1,5 +1,47 @@
 ---
-### 191210 
+### 191212 
+# D-7 :+1: 
+1. 신철헌 
+- 어제 한 일 : 
+    - 프로파일 페이지 팔로워 목록 컴포넌트 껍데기 
+- 오늘 할 일 : 
+    - 프로파일 페이지 팔로워 목록 컴포넌트
+        - 팔로워, 팔로잉
+    - 알람기능 컴포넌트 
+- 이슈 : 
+    - 알람 기능 ㅠㅠ 
+   
+2. 이준호
+- 어제 한 일 : 
+    - 라인 기업탐방
+    - 도커로 redis 띄움
+    - express - redis 연결
+    - socket 연결
+    - 로그인 이후 유저의 socketid를 redis에 저장 (key-value - userid-socketid)
+    
+- 오늘 할 일 : 
+    - 팔로워들에게 알림 날리기
+        - notifyToFllowers(creator, works, followers)
+            - creator (user data)
+            - works (works data)
+            - followers (user.oid[])
+            
+    - music feed 데이터 가져오기
+- 이슈 :
+    - 스키마를 고치면서 소통의 어려움이..
+    
+
+3. 조민지 
+- 어제 한 일 : 팔로우 API 만들기, 양쪽으로 following, follower 추가
+- 오늘 할 일 : 작품 upload시 follower 들에게 msg 추가
+- 이슈 : 
+    - 오늘 수영가요! 
+    - 오늘의 날씨 -2도 입니다. 내일은 -5도라고 하네용! 더 추워용 ㅜ 
+
+---
+
+---
+### 191211
 # D-8 :+1: 
 1. 신철헌 
 - 어제 한 일 : 헤더 구조 개선 등, 버그데이 이슈 해결 
