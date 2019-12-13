@@ -2,7 +2,7 @@
 
 
 
-### FeedWallpaperContainer 설계
+### FeedWorkContainer 설계
 
 - data는 redux에서 global하게 관리되는 배열이다.
 - useGetFeedWallpaperList는 커스텀 훅이다. `skippedNum`은 state로 관리되는 변수이다. `fixedNum`은 useRef로 관리되는 변수이다. 9라는 값을 가지고 있다. (ex,몽고디비에서 0개를 skip하고 9개를 가져온다, 몽고디비에서 9개를 skip하고 9개를 가져온다 등등 )
